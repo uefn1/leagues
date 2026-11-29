@@ -5,20 +5,12 @@
     {
       "name": "Eredivisie",
       "tier": 1,
-      "teams": 18,
-      "notable": [
-        "Ajax",
-        "PSV",
-        "Feyenoord",
-        "AZ Alkmaar",
-        "FC Twente"
-      ]
+      "teams": 18
     },
     {
       "name": "Eerste Divisie",
       "tier": 2,
-      "teams": 20,
-      "notable": []
+      "teams": 20
     }
   ]
 }

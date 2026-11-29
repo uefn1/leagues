@@ -5,19 +5,12 @@
     {
       "name": "Süper Lig",
       "tier": 1,
-      "teams": 19,
-      "notable": [
-        "Galatasaray",
-        "Fenerbahçe",
-        "Beşiktaş",
-        "Trabzonspor"
-      ]
+      "teams": 19
     },
     {
       "name": "TFF 1. Lig",
       "tier": 2,
-      "teams": 18,
-      "notable": []
+      "teams": 18
     }
   ]
 }

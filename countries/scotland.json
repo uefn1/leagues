@@ -5,19 +5,12 @@
     {
       "name": "Scottish Premiership",
       "tier": 1,
-      "teams": 12,
-      "notable": [
-        "Celtic",
-        "Rangers",
-        "Aberdeen",
-        "Heart of Midlothian"
-      ]
+      "teams": 12
     },
     {
       "name": "Scottish Championship",
       "tier": 2,
-      "teams": 10,
-      "notable": []
+      "teams": 10
     }
   ]
 }

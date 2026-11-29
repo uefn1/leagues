@@ -1,0 +1,39 @@
+{
+  "country": "アルゼンチン",
+  "flag": "🇦🇷",
+  "leagues": [
+    {
+      "name": "Liga Profesional",
+      "teams": [
+        "Boca Juniors",
+        "River Plate",
+        "Racing Club",
+        "Independiente",
+        "San Lorenzo",
+        "Vélez Sarsfield",
+        "Estudiantes",
+        "Rosario Central",
+        "Newell's Old Boys",
+        "Talleres",
+        "Huracán",
+        "Argentinos Juniors",
+        "Lanús",
+        "Defensa y Justicia",
+        "Godoy Cruz",
+        "Banfield",
+        "Platense",
+        "Barracas Central",
+        "Instituto",
+        "Unión Santa Fe",
+        "Central Córdoba",
+        "Aldosivi",
+        "Gimnasia La Plata",
+        "Sarmiento",
+        "Atlético Tucumán",
+        "Belgrano",
+        "San Martín SJ",
+        "Deportivo Riestra"
+      ]
+    }
+  ]
+}

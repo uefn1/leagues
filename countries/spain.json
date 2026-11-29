@@ -5,23 +5,12 @@
     {
       "name": "LaLiga",
       "tier": 1,
-      "teams": 20,
-      "notable": [
-        "Real Madrid",
-        "FC Barcelona",
-        "Atlético Madrid",
-        "Athletic Club",
-        "Real Sociedad",
-        "Real Betis",
-        "Sevilla",
-        "Valencia"
-      ]
+      "teams": 20
     },
     {
       "name": "LaLiga Hypermotion",
       "tier": 2,
-      "teams": 22,
-      "notable": []
+      "teams": 22
     }
   ]
 }

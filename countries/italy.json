@@ -5,23 +5,12 @@
     {
       "name": "Serie A",
       "tier": 1,
-      "teams": 20,
-      "notable": [
-        "Inter",
-        "Juventus",
-        "AC Milan",
-        "Napoli",
-        "AS Roma",
-        "Lazio",
-        "Atalanta",
-        "Fiorentina"
-      ]
+      "teams": 20
     },
     {
       "name": "Serie B",
       "tier": 2,
-      "teams": 20,
-      "notable": []
+      "teams": 20
     }
   ]
 }

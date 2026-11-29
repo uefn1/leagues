@@ -5,19 +5,12 @@
     {
       "name": "Primeira Liga",
       "tier": 1,
-      "teams": 18,
-      "notable": [
-        "Benfica",
-        "FC Porto",
-        "Sporting CP",
-        "Braga"
-      ]
+      "teams": 18
     },
     {
       "name": "Liga Portugal 2",
       "tier": 2,
-      "teams": 18,
-      "notable": []
+      "teams": 18
     }
   ]
 }

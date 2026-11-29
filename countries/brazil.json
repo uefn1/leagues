@@ -5,22 +5,12 @@
     {
       "name": "Brasileirão Série A",
       "tier": 1,
-      "teams": 20,
-      "notable": [
-        "Palmeiras",
-        "Flamengo",
-        "Fluminense",
-        "Corinthians",
-        "São Paulo",
-        "Grêmio",
-        "Santos"
-      ]
+      "teams": 20
     },
     {
       "name": "Brasileirão Série B",
       "tier": 2,
-      "teams": 20,
-      "notable": []
+      "teams": 20
     }
   ]
 }

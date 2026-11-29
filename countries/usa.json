@@ -5,20 +5,12 @@
     {
       "name": "Major League Soccer",
       "tier": 1,
-      "teams": 29,
-      "notable": [
-        "Inter Miami",
-        "LA Galaxy",
-        "LAFC",
-        "Seattle Sounders",
-        "Atlanta United"
-      ]
+      "teams": 30
     },
     {
       "name": "USL Championship",
       "tier": 2,
-      "teams": 24,
-      "notable": []
+      "teams": 24
     }
   ]
 }

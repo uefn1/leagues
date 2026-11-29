@@ -1,0 +1,45 @@
+{
+  "country": "アメリカ",
+  "flag": "🇺🇸",
+  "leagues": [
+    {
+      "name": "Major League Soccer",
+      "teams": [
+        "Atlanta United",
+        "Austin FC",
+        "Charlotte FC",
+        "Chicago Fire",
+        "Colorado Rapids",
+        "Columbus Crew",
+        "FC Cincinnati",
+        "FC Dallas",
+        "Houston Dynamo",
+        "Inter Miami",
+        "LA Galaxy",
+        "LAFC",
+        "Minnesota United",
+        "CF Montréal",
+        "Nashville SC",
+        "New England Revolution",
+        "New York City FC",
+        "New York Red Bulls",
+        "Orlando City",
+        "Philadelphia Union",
+        "Portland Timbers",
+        "Real Salt Lake",
+        "San Diego FC",
+        "San Jose Earthquakes",
+        "Seattle Sounders",
+        "Sporting Kansas City",
+        "St. Louis City",
+        "Toronto FC",
+        "Vancouver Whitecaps",
+        "DC United"
+      ]
+    },
+    {
+      "name": "USL Championship",
+      "teams": []
+    }
+  ]
+}

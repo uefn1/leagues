@@ -1,0 +1,33 @@
+{
+  "country": "ポルトガル",
+  "flag": "🇵🇹",
+  "leagues": [
+    {
+      "name": "Primeira Liga",
+      "teams": [
+        "Benfica",
+        "FC Porto",
+        "Sporting CP",
+        "Braga",
+        "Vitória SC",
+        "Famalicão",
+        "Moreirense",
+        "Rio Ave",
+        "Santa Clara",
+        "Estoril",
+        "Gil Vicente",
+        "Casa Pia",
+        "Arouca",
+        "Tondela",
+        "Estrela Amadora",
+        "AVS",
+        "Nacional",
+        "Alverca"
+      ]
+    },
+    {
+      "name": "Liga Portugal 2",
+      "teams": []
+    }
+  ]
+}

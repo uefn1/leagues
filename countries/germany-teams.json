@@ -1,0 +1,33 @@
+{
+  "country": "ドイツ",
+  "flag": "🇩🇪",
+  "leagues": [
+    {
+      "name": "Bundesliga",
+      "teams": [
+        "Bayern München",
+        "Bayer Leverkusen",
+        "Borussia Dortmund",
+        "RB Leipzig",
+        "Eintracht Frankfurt",
+        "VfB Stuttgart",
+        "SC Freiburg",
+        "TSG Hoffenheim",
+        "Mainz 05",
+        "Werder Bremen",
+        "VfL Wolfsburg",
+        "Borussia Mönchengladbach",
+        "Union Berlin",
+        "FC Augsburg",
+        "FC St. Pauli",
+        "1. FC Heidenheim",
+        "Hamburger SV",
+        "1. FC Köln"
+      ]
+    },
+    {
+      "name": "2. Bundesliga",
+      "teams": []
+    }
+  ]
+}

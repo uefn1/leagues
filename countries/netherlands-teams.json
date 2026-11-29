@@ -1,0 +1,33 @@
+{
+  "country": "オランダ",
+  "flag": "🇳🇱",
+  "leagues": [
+    {
+      "name": "Eredivisie",
+      "teams": [
+        "Ajax",
+        "PSV",
+        "Feyenoord",
+        "AZ Alkmaar",
+        "FC Twente",
+        "FC Utrecht",
+        "Go Ahead Eagles",
+        "Sparta Rotterdam",
+        "NEC Nijmegen",
+        "SC Heerenveen",
+        "FC Groningen",
+        "Fortuna Sittard",
+        "PEC Zwolle",
+        "Heracles Almelo",
+        "Excelsior",
+        "Telstar",
+        "NAC Breda",
+        "FC Volendam"
+      ]
+    },
+    {
+      "name": "Eerste Divisie",
+      "teams": []
+    }
+  ]
+}

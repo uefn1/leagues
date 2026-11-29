@@ -5,19 +5,12 @@
     {
       "name": "Pro League",
       "tier": 1,
-      "teams": 16,
-      "notable": [
-        "Club Brugge",
-        "RSC Anderlecht",
-        "Union SG",
-        "KRC Genk"
-      ]
+      "teams": 16
     },
     {
       "name": "Challenger Pro League",
       "tier": 2,
-      "teams": 16,
-      "notable": []
+      "teams": 16
     }
   ]
 }

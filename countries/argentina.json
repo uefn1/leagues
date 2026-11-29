@@ -5,14 +5,7 @@
     {
       "name": "Liga Profesional",
       "tier": 1,
-      "teams": 28,
-      "notable": [
-        "Boca Juniors",
-        "River Plate",
-        "Racing Club",
-        "Independiente",
-        "San Lorenzo"
-      ]
+      "teams": 28
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "country": "メキシコ",
+  "flag": "🇲🇽",
+  "leagues": [
+    {
+      "name": "Liga MX",
+      "teams": [
+        "Club América",
+        "Chivas Guadalajara",
+        "Cruz Azul",
+        "UNAM Pumas",
+        "Tigres UANL",
+        "Monterrey",
+        "Toluca",
+        "Pachuca",
+        "León",
+        "Santos Laguna",
+        "Puebla",
+        "Atlas",
+        "Necaxa",
+        "Tijuana",
+        "Juárez",
+        "Querétaro",
+        "Mazatlán",
+        "San Luis"
+      ]
+    },
+    {
+      "name": "Liga de Expansión MX",
+      "teams": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "country": "イタリア",
+  "flag": "🇮🇹",
+  "leagues": [
+    {
+      "name": "Serie A",
+      "teams": [
+        "Inter",
+        "Napoli",
+        "Juventus",
+        "AC Milan",
+        "Atalanta",
+        "AS Roma",
+        "Lazio",
+        "Fiorentina",
+        "Bologna",
+        "Torino",
+        "Udinese",
+        "Genoa",
+        "Como",
+        "Cagliari",
+        "Hellas Verona",
+        "Parma",
+        "Lecce",
+        "Sassuolo",
+        "Pisa",
+        "Cremonese"
+      ]
+    },
+    {
+      "name": "Serie B",
+      "teams": []
+    }
+  ]
+}

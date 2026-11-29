@@ -5,19 +5,12 @@
     {
       "name": "K League 1",
       "tier": 1,
-      "teams": 12,
-      "notable": [
-        "蔚山HD",
-        "全北現代モーターズ",
-        "FCソウル",
-        "浦項スティーラーズ"
-      ]
+      "teams": 12
     },
     {
       "name": "K League 2",
       "tier": 2,
-      "teams": 13,
-      "notable": []
+      "teams": 13
     }
   ]
 }

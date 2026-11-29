@@ -1,0 +1,35 @@
+{
+  "country": "ブラジル",
+  "flag": "🇧🇷",
+  "leagues": [
+    {
+      "name": "Brasileirão Série A",
+      "teams": [
+        "Flamengo",
+        "Palmeiras",
+        "Cruzeiro",
+        "Botafogo",
+        "Bahia",
+        "São Paulo",
+        "Mirassol",
+        "Fluminense",
+        "Atlético Mineiro",
+        "Grêmio",
+        "Corinthians",
+        "Red Bull Bragantino",
+        "Ceará",
+        "Vasco da Gama",
+        "Santos",
+        "Vitória",
+        "Fortaleza",
+        "Juventude",
+        "Sport Recife",
+        "Internacional"
+      ]
+    },
+    {
+      "name": "Brasileirão Série B",
+      "teams": []
+    }
+  ]
+}

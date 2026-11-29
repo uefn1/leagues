@@ -5,18 +5,12 @@
     {
       "name": "中超聯賽 (CSL)",
       "tier": 1,
-      "teams": 16,
-      "notable": [
-        "上海海港",
-        "山東泰山",
-        "北京国安"
-      ]
+      "teams": 16
     },
     {
       "name": "中甲聯賽",
       "tier": 2,
-      "teams": 16,
-      "notable": []
+      "teams": 16
     }
   ]
 }

@@ -5,38 +5,22 @@
     {
       "name": "Premier League",
       "tier": 1,
-      "teams": 20,
-      "notable": [
-        "Manchester City",
-        "Arsenal",
-        "Liverpool",
-        "Manchester United",
-        "Chelsea",
-        "Tottenham Hotspur",
-        "Newcastle United",
-        "Aston Villa"
-      ]
+      "teams": 20
     },
     {
       "name": "EFL Championship",
       "tier": 2,
-      "teams": 24,
-      "notable": [
-        "Leeds United",
-        "Southampton"
-      ]
+      "teams": 24
     },
     {
       "name": "EFL League One",
       "tier": 3,
-      "teams": 24,
-      "notable": []
+      "teams": 24
     },
     {
       "name": "EFL League Two",
       "tier": 4,
-      "teams": 24,
-      "notable": []
+      "teams": 24
     }
   ]
 }

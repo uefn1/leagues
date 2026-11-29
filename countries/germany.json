@@ -5,21 +5,12 @@
     {
       "name": "Bundesliga",
       "tier": 1,
-      "teams": 18,
-      "notable": [
-        "Bayern München",
-        "Borussia Dortmund",
-        "RB Leipzig",
-        "Bayer Leverkusen",
-        "VfB Stuttgart",
-        "Eintracht Frankfurt"
-      ]
+      "teams": 18
     },
     {
       "name": "2. Bundesliga",
       "tier": 2,
-      "teams": 18,
-      "notable": []
+      "teams": 18
     }
   ]
 }
