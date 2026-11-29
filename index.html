@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Football Leagues - 国別サッカーリーグ一覧</title>
+<style>
+  :root { --bg:#0f1420; --card:#1a2233; --accent:#4fc3f7; --text:#e8ecf4; --muted:#94a3b8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
+  header { padding:2rem 1rem; text-align:center; background:linear-gradient(135deg,#12203a,#0f1420); }
+  header h1 { font-size:1.8rem; margin-bottom:.3rem; }
+  header p { color:var(--muted); font-size:.95rem; }
+  .toolbar { max-width:860px; margin:1.2rem auto; padding:0 1rem; display:flex; gap:.8rem; }
+  #search { flex:1; padding:.7rem 1rem; border-radius:10px; border:1px solid #2b3a55; background:var(--card); color:var(--text); font-size:1rem; outline:none; }
+  #search:focus { border-color:var(--accent); }
+  main { max-width:860px; margin:0 auto 3rem; padding:0 1rem; }
+  .country { margin-bottom:1.4rem; }
+  .country-head { display:flex; align-items:center; gap:.6rem; padding:.9rem 1.1rem; background:var(--card); border-radius:12px 12px 0 0; cursor:pointer; border:1px solid #2b3a55; }
+  .country-head .flag { font-size:1.5rem; }
+  .country-head h2 { font-size:1.1rem; flex:1; }
+  .country-head .count { color:var(--muted); font-size:.85rem; }
+  .country-head .chev { transition:transform .2s; color:var(--muted); }
+  .country.open .chev { transform:rotate(90deg); }
+  .leagues { display:none; border:1px solid #2b3a55; border-top:none; border-radius:0 0 12px 12px; padding:.4rem .6rem .6rem; }
+  .country.open .leagues { display:block; }
+  .league { padding:.7rem .6rem; border-bottom:1px solid #22304a; }
+  .league:last-child { border-bottom:none; }
+  .league-top { display:flex; align-items:center; gap:.6rem; flex-wrap:wrap; }
+  .tier-badge { background:#24365a; color:var(--accent); font-size:.75rem; padding:.15rem .55rem; border-radius:999px; }
+  .league-name { font-weight:600; }
+  .league-teams { color:var(--muted); font-size:.85rem; }
+  .notable { margin-top:.35rem; display:flex; flex-wrap:wrap; gap:.35rem; }
+  .chip { background:#22304a; border-radius:999px; padding:.15rem .6rem; font-size:.78rem; }
+  .empty { text-align:center; color:var(--muted); padding:2rem; }
+  .err { color:#f87171; text-align:center; padding:2rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>⚽ Football Leagues</h1>
+  <p>国別サッカーリーグ一覧（countries/*.json から参照）</p>
+</header>
+<div class="toolbar"><input id="search" type="search" placeholder="国名・リーグ名で検索…"></div>
+<main id="app"><div class="empty">読み込み中…</div></main>
+<script>
+const app = document.getElementById('app');
+const search = document.getElementById('search');
+let data = [];
+
+async function load() {
+  try {
+    const idx = await (await fetch('countries/index.json')).json();
+    data = await Promise.all(idx.map(async c => {
+      const d = await (await fetch('countries/' + c.code + '.json')).json();
+      return d;
+    }));
+    render('');
+  } catch (e) {
+    app.innerHTML = '<div class="err">データの読み込みに失敗しました。ローカルでは CORS 制限のため表示できない場合があります。GitHub Pages など HTTP サーバー上で開いてください。</div>';
+  }
+}
+
+function render(q) {
+  q = q.trim().toLowerCase();
+  app.innerHTML = '';
+  for (const c of data) {
+    const leagues = c.leagues.filter(l =>
+      !q || c.country.toLowerCase().includes(q) || l.name.toLowerCase().includes(q) ||
+      (l.notable||[]).some(t => t.toLowerCase().includes(q)));
+    if (q && leagues.length === 0) continue;
+    const div = document.createElement('div');
+    div.className = 'country' + (q ? ' open' : '');
+    div.innerHTML = '<div class="country-head"><span class="flag">' + c.flag + '</span><h2>' + c.country +
+      '</h2><span class="count">' + c.leagues.length + ' リーグ</span><span class="chev">▶</span></div><div class="leagues"></div>';
+    const box = div.querySelector('.leagues');
+    for (const l of leagues) {
+      const el = document.createElement('div');
+      el.className = 'league';
+      el.innerHTML = '<div class="league-top"><span class="tier-badge">Tier ' + l.tier + '</span><span class="league-name">' +
+        l.name + '</span><span class="league-teams">' + l.teams + ' チーム</span></div>' +
+        ((l.notable && l.notable.length) ? '<div class="notable">' + l.notable.map(t => '<span class="chip">' + t + '</span>').join('') + '</div>' : '');
+      box.appendChild(el);
+    }
+    div.querySelector('.country-head').addEventListener('click', () => div.classList.toggle('open'));
+    app.appendChild(div);
+  }
+  if (!app.children.length) app.innerHTML = '<div class="empty">該当する国・リーグが見つかりません</div>';
+}
+
+search.addEventListener('input', e => render(e.target.value));
+load();
+</script>
+</body>
+</html>

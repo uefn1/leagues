@@ -1,0 +1,23 @@
+{
+  "country": "トルコ",
+  "flag": "🇹🇷",
+  "leagues": [
+    {
+      "name": "Süper Lig",
+      "tier": 1,
+      "teams": 19,
+      "notable": [
+        "Galatasaray",
+        "Fenerbahçe",
+        "Beşiktaş",
+        "Trabzonspor"
+      ]
+    },
+    {
+      "name": "TFF 1. Lig",
+      "tier": 2,
+      "teams": 18,
+      "notable": []
+    }
+  ]
+}

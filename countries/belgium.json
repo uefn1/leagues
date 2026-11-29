@@ -1,0 +1,23 @@
+{
+  "country": "ベルギー",
+  "flag": "🇧🇪",
+  "leagues": [
+    {
+      "name": "Pro League",
+      "tier": 1,
+      "teams": 16,
+      "notable": [
+        "Club Brugge",
+        "RSC Anderlecht",
+        "Union SG",
+        "KRC Genk"
+      ]
+    },
+    {
+      "name": "Challenger Pro League",
+      "tier": 2,
+      "teams": 16,
+      "notable": []
+    }
+  ]
+}

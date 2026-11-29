@@ -1,0 +1,17 @@
+{
+  "country": "オーストラリア",
+  "flag": "🇦🇺",
+  "leagues": [
+    {
+      "name": "A-League Men",
+      "tier": 1,
+      "teams": 12,
+      "notable": [
+        "Melbourne City",
+        "Sydney FC",
+        "Melbourne Victory",
+        "Western Sydney Wanderers"
+      ]
+    }
+  ]
+}

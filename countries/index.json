@@ -1,0 +1,92 @@
+[
+  {
+    "code": "japan",
+    "ja": "日本",
+    "flag": "🇯🇵"
+  },
+  {
+    "code": "england",
+    "ja": "イングランド",
+    "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+  },
+  {
+    "code": "spain",
+    "ja": "スペイン",
+    "flag": "🇪🇸"
+  },
+  {
+    "code": "italy",
+    "ja": "イタリア",
+    "flag": "🇮🇹"
+  },
+  {
+    "code": "germany",
+    "ja": "ドイツ",
+    "flag": "🇩🇪"
+  },
+  {
+    "code": "france",
+    "ja": "フランス",
+    "flag": "🇫🇷"
+  },
+  {
+    "code": "netherlands",
+    "ja": "オランダ",
+    "flag": "🇳🇱"
+  },
+  {
+    "code": "portugal",
+    "ja": "ポルトガル",
+    "flag": "🇵🇹"
+  },
+  {
+    "code": "brazil",
+    "ja": "ブラジル",
+    "flag": "🇧🇷"
+  },
+  {
+    "code": "argentina",
+    "ja": "アルゼンチン",
+    "flag": "🇦🇷"
+  },
+  {
+    "code": "usa",
+    "ja": "アメリカ",
+    "flag": "🇺🇸"
+  },
+  {
+    "code": "south-korea",
+    "ja": "韓国",
+    "flag": "🇰🇷"
+  },
+  {
+    "code": "china",
+    "ja": "中国",
+    "flag": "🇨🇳"
+  },
+  {
+    "code": "australia",
+    "ja": "オーストラリア",
+    "flag": "🇦🇺"
+  },
+  {
+    "code": "belgium",
+    "ja": "ベルギー",
+    "flag": "🇧🇪"
+  },
+  {
+    "code": "turkey",
+    "ja": "トルコ",
+    "flag": "🇹🇷"
+  },
+  {
+    "code": "scotland",
+    "ja": "スコットランド",
+    "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿"
+  },
+  {
+    "code": "mexico",
+    "ja": "メキシコ",
+    "flag": "🇲🇽"
+  }
+]

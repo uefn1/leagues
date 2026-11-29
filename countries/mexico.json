@@ -1,0 +1,25 @@
+{
+  "country": "メキシコ",
+  "flag": "🇲🇽",
+  "leagues": [
+    {
+      "name": "Liga MX",
+      "tier": 1,
+      "teams": 18,
+      "notable": [
+        "Club América",
+        "Chivas Guadalajara",
+        "Cruz Azul",
+        "UNAM Pumas",
+        "Tigres UANL",
+        "Monterrey"
+      ]
+    },
+    {
+      "name": "Liga de Expansión MX",
+      "tier": 2,
+      "teams": 14,
+      "notable": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "country": "アルゼンチン",
+  "flag": "🇦🇷",
+  "leagues": [
+    {
+      "name": "Liga Profesional",
+      "tier": 1,
+      "teams": 28,
+      "notable": [
+        "Boca Juniors",
+        "River Plate",
+        "Racing Club",
+        "Independiente",
+        "San Lorenzo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "country": "ドイツ",
+  "flag": "🇩🇪",
+  "leagues": [
+    {
+      "name": "Bundesliga",
+      "tier": 1,
+      "teams": 18,
+      "notable": [
+        "Bayern München",
+        "Borussia Dortmund",
+        "RB Leipzig",
+        "Bayer Leverkusen",
+        "VfB Stuttgart",
+        "Eintracht Frankfurt"
+      ]
+    },
+    {
+      "name": "2. Bundesliga",
+      "tier": 2,
+      "teams": 18,
+      "notable": []
+    }
+  ]
+}

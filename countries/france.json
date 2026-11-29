@@ -1,0 +1,25 @@
+{
+  "country": "フランス",
+  "flag": "🇫🇷",
+  "leagues": [
+    {
+      "name": "Ligue 1",
+      "tier": 1,
+      "teams": 18,
+      "notable": [
+        "Paris Saint-Germain",
+        "AS Monaco",
+        "Marseille",
+        "Lille",
+        "Lyon",
+        "Nice"
+      ]
+    },
+    {
+      "name": "Ligue 2",
+      "tier": 2,
+      "teams": 18,
+      "notable": []
+    }
+  ]
+}
