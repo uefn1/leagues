@@ -1,0 +1,28 @@
+:root { --bg:#0f1420; --card:#1a2233; --accent:#4fc3f7; --text:#e8ecf4; --muted:#94a3b8; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
+header { padding:2rem 1rem; text-align:center; background:linear-gradient(135deg,#12203a,#0f1420); }
+header h1 { font-size:1.8rem; margin-bottom:.3rem; }
+header p { color:var(--muted); font-size:.95rem; }
+.toolbar { max-width:860px; margin:1.2rem auto; padding:0 1rem; display:flex; gap:.8rem; }
+#search { flex:1; padding:.7rem 1rem; border-radius:10px; border:1px solid #2b3a55; background:var(--card); color:var(--text); font-size:1rem; outline:none; }
+#search:focus { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto 3rem; padding:0 1rem; }
+.country { margin-bottom:1.4rem; }
+.country-head { display:flex; align-items:center; gap:.6rem; padding:.9rem 1.1rem; background:var(--card); border-radius:12px 12px 0 0; cursor:pointer; border:1px solid #2b3a55; }
+.country-head .flag { font-size:1.5rem; }
+.country-head h2 { font-size:1.1rem; flex:1; }
+.country-head .count { color:var(--muted); font-size:.85rem; }
+.country-head .chev { transition:transform .2s; color:var(--muted); }
+.country.open .chev { transform:rotate(90deg); }
+.leagues { display:none; border:1px solid #2b3a55; border-top:none; border-radius:0 0 12px 12px; padding:.4rem .6rem .6rem; }
+.country.open .leagues { display:block; }
+.league { padding:.7rem .6rem; border-bottom:1px solid #22304a; }
+.league:last-child { border-bottom:none; }
+.league-top { display:flex; align-items:center; gap:.6rem; flex-wrap:wrap; }
+.tier-badge { background:#24365a; color:var(--accent); font-size:.75rem; padding:.15rem .55rem; border-radius:999px; }
+.league-name { font-weight:600; }
+.league-teams { color:var(--muted); font-size:.85rem; }
+.chip { background:#22304a; border-radius:999px; padding:.15rem .6rem; font-size:.78rem; }
+.empty { text-align:center; color:var(--muted); padding:2rem; }
+.err { color:#f87171; text-align:center; padding:2rem; }
